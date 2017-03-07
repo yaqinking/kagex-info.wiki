@@ -6,7 +6,11 @@ From [kirikiriz file format](https://krkrz.github.io/docs/specification/fileform
 
 The example to use addFont plugin in tjs. (KAG system)
 
-```
+```javascript
+
+// In Initialize.tjs Plugins.link place, put addFont.dll to plugins/ folder
+Plugins.link("addFont.dll");
+
 // put font file under data/
 System.addFont("SourceHanSansCN-Normal.otf", true);
 
